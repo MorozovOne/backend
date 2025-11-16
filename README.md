@@ -15,9 +15,6 @@
 ## Быстрый старт
 
 ```bash
-cp .env .env
-# поправь значения (SECRET_KEY, OPENAI_API_KEY, GOOGLE_* и т.д.)
-
 docker compose up --build
 ```
 
